@@ -1,0 +1,37 @@
+{
+    "React Native Screen Component": {
+      "prefix": "rnscreen",
+      "body": [
+        "import { StyleSheet } from 'react-native';",
+        "",
+        "const ${1:ScreenName}Screen = ({}: ${1:ScreenName}ScreenProps) => {",
+        "  return <></>;",
+        "};",
+        "",
+        "const styles = StyleSheet.create({});",
+        "",
+        "export default ${1:ScreenName}Screen;",
+        ""
+      ],
+      "description": "Creates a React Native screen component with a customizable name"
+    },
+    "React Native Component": {
+      "prefix": "rncomponent",
+      "body": [
+        "import { StyleSheet } from 'react-native';",
+        "",
+        "interface ${1:ComponentName}Props {}",
+        "",
+        "const ${1:ComponentName} = ({}: ${1:ComponentName}Props) => {",
+        "  return <></>;",
+        "};",
+        "",
+        "const styles = StyleSheet.create({});",
+        "",
+        "export default ${1:ComponentName};",
+        ""
+      ],
+      "description": "Creates a React Native screen component with a customizable name"
+    }
+  
+}

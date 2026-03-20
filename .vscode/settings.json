@@ -1,0 +1,28 @@
+{
+    "eslint.format.enable": true,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit"
+    },
+    "eslint.validate": [
+      "javascript",
+      "typescript",
+      "javascriptreact",
+      "typescriptreact",
+      "json"
+    ],
+    "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode" // Set Prettier as the default formatter for JavaScript
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode" // Set Prettier as the default formatter for TypeScript
+    },
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode" // Set Prettier as the default formatter for TypeScript React
+    },
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode" // Set Prettier as the default formatter for JSON
+    },
+    "prettier.requireConfig": true // Ensure Prettier requires a config file
+  }
+  
